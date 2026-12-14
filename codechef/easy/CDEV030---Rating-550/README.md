@@ -22,7 +22,7 @@ Notebook	$2.50	5
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T09:48:39.274Z  
+**Submitted:** 2026-12-14T09:48:54.831Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -32,7 +32,7 @@ int main() {
     printf("Item:\tPrice: Quantity:\n");
 
     // TODO: Print Pen details with tab spacing
-    printf("Pen\t$1.20 10");
+    printf("Pen\t$1.20 10\n");
 
     // TODO: Print Notebook details with tab spacing
     printf("Notebook\t$2.50 5");
