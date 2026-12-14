@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    // TODO: Print header with tab escape sequences
+    printf("Item:\tPrice: Quantity:\n");
+
+    // TODO: Print Pen details with tab spacing
+    printf("Pen\t$1.20 10");
+
+    // TODO: Print Notebook details with tab spacing
+    printf("Notebook\t$2.50 5");
+
+    return 0;
+}
