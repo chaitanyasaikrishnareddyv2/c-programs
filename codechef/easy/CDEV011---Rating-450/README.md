@@ -4,16 +4,53 @@
 
 ## Problem
 
-_Description not available._
+### Valid Code Block Usage
+
+Which of the following C code snippets correctly defines the `main` function with a code block?
+
+ **Option 1:** 
+
+```
+main()
+    printf("Hello!");
+
+```
+
+ **Option 2:** 
+
+```
+main() {
+    printf("Hello!");
+}
+
+```
+
+ **Option 3:** 
+
+```
+main() [
+    printf("Hello!");
+]
+
+```
+
+ **Option 4:** 
+
+```
+main {
+    printf("Hello!");
+}
+
+```
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T04:12:28.106Z  
+**Submitted:** 2026-12-14T04:12:41.492Z  
 
-```c_cpp
+```cpp
 #include <stdio.h> // Include standard input-output library
 
 int main() {
