@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main() {
+	// your code goes here
+printf("--- The C-fe Corner ---\nEspresso\t$2.50\nLatte\t$3.75\nCappuccino\t$3.75\n\n\"Best Coffee in Town!\"\nSpecials menu at: C:\\menus\\today.txt ");
+}
+
