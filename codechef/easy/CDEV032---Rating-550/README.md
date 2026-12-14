@@ -23,7 +23,7 @@ Displaying a famous quote:
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T09:52:22.088Z  
+**Submitted:** 2026-12-14T09:53:00.593Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -31,7 +31,7 @@ Displaying a famous quote:
 int main() {
     
     // Write Your Code Here
-printf("Displaying a famous quote:\\n\t\"Success is not final,\n\tfailure is not fatal:\n\tIt is the courage to continue that counts.\"");
+printf("Displaying a famous quote:\n\t\"Success is not final,\n\tfailure is not fatal:\n\tIt is the courage to continue that counts.\"");
     return 0;
 }
 ```
