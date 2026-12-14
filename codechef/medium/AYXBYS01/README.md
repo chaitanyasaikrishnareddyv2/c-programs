@@ -30,7 +30,7 @@ First line of code,
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T03:56:17.504Z  
+**Submitted:** 2026-12-14T04:10:18.930Z  
 
 ```c_cpp
 #include <stdio.h>
