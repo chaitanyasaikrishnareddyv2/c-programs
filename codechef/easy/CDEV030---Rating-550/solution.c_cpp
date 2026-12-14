@@ -5,7 +5,7 @@ int main() {
     printf("Item:\tPrice: Quantity:\n");
 
     // TODO: Print Pen details with tab spacing
-    printf("Pen\t$1.20 10");
+    printf("Pen\t$1.20 10\n");
 
     // TODO: Print Notebook details with tab spacing
     printf("Notebook\t$2.50 5");
