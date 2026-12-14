@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main() {
+    printf("First line of code,\n\tA new world starts to form,\n\tHello, World rings out.");
+    
+
+    return 0;
+}
