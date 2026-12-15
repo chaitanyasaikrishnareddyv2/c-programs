@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+   short s = 100;
+   int i = 50000;
+   long l = 2000000000;
+   printf("Small Number: %hd\n",s);
+   printf("Medium Number: %d\n",i);
+   printf("large Number: %ld\n",l);
+   printf("The Sum is: %ld",s+i+l);
+
+
+    return 0;
+}
