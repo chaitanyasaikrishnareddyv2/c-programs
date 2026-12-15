@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    // write your code here
+     int id = 49;
+     int section = 100;
+     float tp = 25.75f;
+     char zid = id;
+     char zsection = section;
+     printf("Zoo ID (converted to char): %c",zid);
+     printf("Zoo Section (converted to char): %c",zsection);
+     printf("Ticket Price: %f",tp);
+    return 0;
+}
