@@ -1,0 +1,38 @@
+# CDEVPROB16
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+_Description not available._
+
+## Solution
+
+**Language:** c_cpp  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-15T06:07:01.521Z  
+
+```c_cpp
+#include <stdio.h>
+
+int main() {
+    // Declare an int variable for a portion of the balance (in millions)
+    // Represent 500 million 
+    int b = 500;
+    // Declare a long variable for the total bank balance and assign it the value 10000000
+    long tb = 10000000;
+    
+    // Print the value of millions portion
+    printf("Balance in millions: %d million\n",b);
+    
+    // Print the total bank balance
+    printf("Total Bank Balance: %ld millions",tb);
+    
+    return 0;
+}
+```
+
+---
+
+[View on CodeChef](https://www.codechef.com/problems/CDEVPROB16)
