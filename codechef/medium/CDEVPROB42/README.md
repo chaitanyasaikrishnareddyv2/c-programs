@@ -4,33 +4,16 @@
 
 ## Problem
 
-### Implicit Type Conversion in C
-
-Perform the type implicit conversion from short to double and fill in the blank.
-
-```
-#include <stdio.h>
-
-int main() {
-    short s = -434;  // Declare and initialize a short variable
-    ______________;  // Implicit conversion from short to double
-
-    printf("Short value: %d\n", s);
-    printf("Converted Double value: %d", d);
-
-    return 0;
-}
-
-```
+_Description not available._
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T07:49:43.655Z  
+**Submitted:** 2026-12-15T07:49:32.262Z  
 
-```cpp
+```c_cpp
 #include <stdio.h>
 
 int main() {
