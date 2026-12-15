@@ -30,7 +30,7 @@ Ticket Price: 25.750000
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T07:59:14.100Z  
+**Submitted:** 2026-12-15T07:59:32.263Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -42,8 +42,8 @@ int main() {
      float tp = 25.75f;
      char zid = id;
      char zsection = section;
-     printf("Zoo ID (converted to char): %c",zid);
-     printf("Zoo Section (converted to char): %c",zsection);
+     printf("Zoo ID (converted to char): %c\n",zid);
+     printf("Zoo Section (converted to char): %c\n",zsection);
      printf("Ticket Price: %f",tp);
     return 0;
 }
