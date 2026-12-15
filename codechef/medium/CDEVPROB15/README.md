@@ -21,7 +21,7 @@ Total Bank Balance: 10000000 millions
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T06:06:37.727Z  
+**Submitted:** 2026-12-15T06:06:55.633Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -34,7 +34,7 @@ int main() {
     long tb = 10000000;
     
     // Print the value of millions portion
-    printf("Balance in millions: %d million",b);
+    printf("Balance in millions: %d million\n",b);
     
     // Print the total bank balance
     printf("Total Bank Balance: %ld millions",tb);
