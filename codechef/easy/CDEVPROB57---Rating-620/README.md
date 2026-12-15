@@ -26,7 +26,7 @@ Books available after update: 870
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T08:08:56.583Z  
+**Submitted:** 2026-12-15T08:09:06.919Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -35,7 +35,7 @@ Books available after update: 870
  int ba = 850;
 int main() {
     // Write your code here
-printf("Books available before update: %d",ba);
+printf("Books available before update: %d\n",ba);
 ba = 870;
 printf("Books available after update: %d",ba);
     return 0;
