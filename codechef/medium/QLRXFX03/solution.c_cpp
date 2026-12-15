@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int main() {
+    
+    double pi_constant = 3.14159265359;
+
+    // 1: Declare variables for float, double, and int representations of Pi.
+    float pi_f = pi_constant;
+    double pi_d = pi_constant;
+    int pi_i = pi_constant;
+    
+
+    printf("--- Storing a High-Precision Value ---\n");
+    printf("Original Value:   3.14159265359\n");
+    printf("Stored as float:  %.12f\n", pi_f);
+    printf("Stored as double: %.12lf\n", pi_d);
+    printf("Float cast to int: %d\n\n", pi_i);
+
+
+    // 2: Declare variables for division.
+   
+   double div = 22.000000000/7.00000000000;
+   float div_f = div;
+   double div_d = div;
+   
+
+    printf("--- Calculating 22.0 / 7.0 ---\n");
+    printf("Result as float:  %.12f\n", div_f);
+    printf("Result as double: %.12lf\n", div_d);
+
+    return 0;
+}
