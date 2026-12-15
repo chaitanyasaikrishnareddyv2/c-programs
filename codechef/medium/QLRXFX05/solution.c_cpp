@@ -1,9 +1,26 @@
 #include <stdio.h>
 
 int main() {
-  printf("Is the light on? 1\nIs night mode active? 0\nIs the sensor Active? 1\nIs the Heating on? 1");
-    
-    
+    // 1. Declare a _Bool for the light and set it to true (1)
+    _Bool isLightOn = 1;
+
+    // 2. Declare a _Bool for night mode and set it to false (0)
+    _Bool isNightMode = 0;
+
+    // 3. Given an int sensor reading and cast it to a _Bool
+    int sensorReading = 5;
+    _Bool isSensorActive = (_Bool)sensorReading;
+
+    // 4. Declare a _Bool and assign the result of a comparison to it
+    _Bool isHeatingOn = (15 < 20);
+
+    // 5. Print all the boolean values (1 for true, 0 for false)
+    printf("Is the Light on? %d\n", isLightOn);
+    printf("Is night mode active? %d\n", isNightMode);
+    printf("Is the sensor active? %d\n", isSensorActive);
+    printf("Is the heating on? %d\n", isHeatingOn);
+
+
 
     return 0;
 }
