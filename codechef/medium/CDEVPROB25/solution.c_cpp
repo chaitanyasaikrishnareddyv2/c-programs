@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    // Declare and initialize student details
+    char g = 'B';
+    short id = 12;
+    int num = 20231;
+
+    // Print student details
+    printf("Student Grade: %c\nStudent Id: %d\nSection Number: %hd",g,num,id);
+
+    return 0;
+}
