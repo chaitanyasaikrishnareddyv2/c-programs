@@ -28,7 +28,7 @@ PIN Code: 111111
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T07:34:51.533Z  
+**Submitted:** 2026-12-15T07:35:18.781Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -39,9 +39,9 @@ int main() {
     long num = 9876543210 , code = 111111;   // Declare a long for contact number(9876543210) and PIN(111111) Code of a person and assign a value
 
     // Print the values of the variables
-    printf("Age: %d", age);      // Print age
-    printf("Height: %d", height);   // Print height 
-    printf("Contact Number: %ld", num);      // Print contact number
+    printf("Age: %d\n", age);      // Print age
+    printf("Height: %d\n", height);   // Print height 
+    printf("Contact Number: %ld\n", num);      // Print contact number
     printf("PIN Code: %ld", code);     // Print PIN Code
 
     return 0;
