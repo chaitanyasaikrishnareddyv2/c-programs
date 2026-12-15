@@ -8,7 +8,7 @@ int main() {
     long tb = 10000000;
     
     // Print the value of millions portion
-    printf("Balance in millions: %d million",b);
+    printf("Balance in millions: %d million\n",b);
     
     // Print the total bank balance
     printf("Total Bank Balance: %ld millions",tb);
