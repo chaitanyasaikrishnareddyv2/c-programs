@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    // Declare an int variable for a portion of the balance (in millions)
+    // Represent 500 million 
+    int b = 500;
+    // Declare a long variable for the total bank balance and assign it the value 10000000
+    long tb = 10000000;
+    
+    // Print the value of millions portion
+    printf("Balance in millions: %d million\n",b);
+    
+    // Print the total bank balance
+    printf("Total Bank Balance: %ld millions",tb);
+    
+    return 0;
+}
