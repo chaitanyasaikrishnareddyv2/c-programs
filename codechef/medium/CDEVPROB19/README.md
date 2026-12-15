@@ -4,35 +4,43 @@
 
 ## Problem
 
-_Description not available._
+### Discounted Price
+
+You are given the original price of a product and the discounted price. Your task is to declare the appropriate data types for both of them using `float` and `double`.
+
+ **When executed, the code will show:** 
+
+```
+Original Price: 1678.991233
+Discounted Price: 1600.000000
+
+```
 
 ## Solution
 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T06:08:29.520Z  
+**Submitted:** 2026-12-15T06:10:39.581Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-    // Declare a float variable for average flight altitude
-    float avgAltitude = 35000.75f;  
+    // Declare double variable for the original price 
+    double originalPrice = 1678.99123340;
+    
+    // Declare float varaible for the discounted price
+    float discountedPrice = 1600.00f;
 
-    // Declare a double variable for the highest recorded altitude
-    double maxAltitude = 45367.0987654321;  
-
-    // %f is used here to print floating-point values in C (for both 'float' and 'double' types).
-    // By default, the precision is 6 decimal places for both 'float' and 'double' types when using %f
-    printf("Average Flight Altitude (float): %f\n", avgAltitude);  // Output will be up to 6 decimal places
-
-    // Similar to the float, it will also print the 'double' value with 6 decimal places by default.
-    printf("Maximum Flight Altitude (double): %f", maxAltitude);  
+    // Print the original price
+    printf("Original Price: %lf\n", originalPrice);
+    
+    // Print the discounted price
+    printf("Discounted Price: %f", discountedPrice);
 
     return 0;
 }
-
 ```
 
 ---
