@@ -1,0 +1,19 @@
+#include <stdio.h>  
+
+int main() {
+    // Declare and initialize the variable 
+    int ticketPrice = 120;     // Cost of one movie ticket in ?
+    int ticketsSold = 50;      // Total tickets sold
+    int expenses = 300;        // Fixed expenses for the day
+    int snackEarnings = 500;   // Extra income from snacks
+    
+    // Write Your Code
+      int gr = ticketPrice*ticketsSold;
+      int afte = gr-expenses;
+      int tot = afte+snackEarnings;
+    // Print all the results
+     printf("Gross Revenue from Tickets: %d\n",gr);
+     printf("After Expenses: %d\n",afte);
+     printf("Final Total with Snacks: %d",tot);
+    return 0;  
+}
