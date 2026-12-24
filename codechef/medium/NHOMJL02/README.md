@@ -4,9 +4,7 @@
 
 ## Problem
 
-### Flight Code Extractor
-
-Chef is working for an  **airline's baggage management system**. Each passenger booking is represented by a  **9-character code**.
+Chef is working for an **airline's baggage management system**. Each passenger booking is represented by a **9-character code**.
 
 The structure of the booking code is as follows:
 
@@ -28,36 +26,41 @@ Chef’s task is to write a program that:
 ### Sample 1:
 Input
 Output
-
 ```
 BAW747LHR
 ```
-
 ```
 747
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T18:17:32.911Z  
+**Submitted:** 2026-12-24T17:32:08.650Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 #include <string.h>
 
 int main() {
     char booking_code[10];
     char flight_number[4];
+    int j = 0;
 
     // Read the 9-character booking code
     scanf("%s",booking_code);
 
     // --- Your code here ---
-   strncpy(flight_number,booking_code+3,3);
-   flight_number[3] = '\0';
+   if (strlen(booking_code) == 9)
+   {
+       for (int i = 3 ; i<6 ; i++)
+       {
+           flight_number[j] = booking_code[i];
+           j++;
+       }
+   }
    
    
 
