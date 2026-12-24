@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Simple Email Validator
-
 Chef is building a basic user signup system and wants to ensure that users provide valid email addresses.
 
 To keep things simple, Chef defines an email as valid only if it satisfies both of the following rules:
@@ -25,35 +23,30 @@ Write a C program that reads a single string (the email) and prints "Valid" if i
 ### Sample 1:
 Input
 Output
-
 ```
 user@example.com
 ```
-
 ```
 Valid
 ```
-
 ### Sample 2:
 Input
 Output
-
 ```
 user@example.org
 ```
-
 ```
 Invalid
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T18:05:30.750Z  
+**Submitted:** 2026-12-24T17:25:49.938Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 #include <string.h>
 
@@ -64,18 +57,19 @@ int main() {
     int atCount = 0;
     int len = strlen(email);
 
-    for(int i = 0;i<len;i++)
+    // Count '@' symbols
+    if (len>=1 && len<=100)
     {
-        if(email[i] =='@')
+        for (int i = 0 ; i<len ; i++)
         {
-            atCount++;
+           if (email[i] == '@')
+           {
+               atCount++;
+           }
         }
     }
     
-    
-
-    // Check for exactly one '@' and ends with ".com"
-    if(len>=4&&strcmp(&email[len-4],".com") == 0 && atCount ==1)
+    if (atCount == 1 && strcmp(&email[len-4],".com") == 0)
     {
         printf("Valid");
     }
@@ -83,6 +77,9 @@ int main() {
     {
         printf("Invalid");
     }
+
+    // Check for exactly one '@' and ends with ".com"
+    
     
     
 
