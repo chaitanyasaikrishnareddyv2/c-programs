@@ -20,7 +20,7 @@ Length of the string is: 21
 **Language:** C  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T06:20:27.223Z  
+**Submitted:** 2026-12-26T06:21:11.195Z  
 
 ```c
 #include <stdio.h>
@@ -39,7 +39,7 @@ void printLength(char str[]) {
     int length = 0;
     
     // Fill in the code to calculate the string length
-    while (str[length]!=0) {
+    while (str[length]!='\0') {
         length++;
     }
     
