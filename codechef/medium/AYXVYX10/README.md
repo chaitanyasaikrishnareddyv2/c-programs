@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Sales Performance Matrix
-
 You are a sales manager analyzing your team's performance. The sales data is represented as a 3x3 grid, where each row represents a different salesperson and each column represents a different month. Your task is to write a program that reads this 3x3 matrix and calculates two things:
 
 - The total sales for each salesperson (the sum of each row)
@@ -19,13 +17,11 @@ You are a sales manager analyzing your team's performance. The sales data is rep
 ### Sample 1:
 Input
 Output
-
 ```
 1 2 3
 4 5 6
 7 8 9
 ```
-
 ```
 Sum of row 0: 6
 Sum of row 1: 15
@@ -37,17 +33,17 @@ Sum of column 2: 18
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T17:35:24.807Z  
+**Submitted:** 2026-12-26T16:55:13.895Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 
 int main() {
-    int sales[3][3],s;
-
+    int sales[3][3];
+    int sr = 0 , sc =0;
     // Read the matrix from the user
     for (int i = 0; i < 3; i++) {
         for (int j = 0; j < 3; j++) {
@@ -55,24 +51,31 @@ int main() {
         }
     }
 
-    for(int i=0;i<3;i++)
+    // Calculate and print sum of each row
+    for (int i = 0 ; i < 3 ; i++)
     {
-        s=0;
-        for(int j = 0;j<3;j++)
+        sr = 0;
+        for (int j = 0 ; j < 3 ; j++)
         {
-            s=s+sales[i][j];
+            sr+=sales[i][j];
         }
-        printf("Sum of row %d: %d\n",i,s);
+        printf("Sum of row %d: %d\n",i,sr);
     }
-   for(int j=0;j<3;j++)
-   {
-       s=0;
-       for(int i =0;i<3;i++)
-       {
-           s=s+sales[i][j];
-       }
-       printf("Sum of column %d: %d\n",j,s);
-   }
+    
+    
+
+    // Calculate and print sum of each column
+    for (int i = 0 ; i < 3 ; i++)
+    {
+        sc = 0;
+        for (int j = 0 ; j < 3 ; j++)
+        
+        {
+            sc+=sales[j][i];
+        }
+        printf("Sum of column %d: %d\n",i,sc);
+    }
+   
    
 
     return 0;
