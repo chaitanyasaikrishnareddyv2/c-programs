@@ -14,7 +14,7 @@ void printLength(char str[]) {
     int length = 0;
     
     // Fill in the code to calculate the string length
-    while (str[length]!=0) {
+    while (str[length]!='\0') {
         length++;
     }
     
