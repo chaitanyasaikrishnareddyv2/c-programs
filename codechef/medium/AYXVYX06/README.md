@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Score Booster
-
 A game developer wants to boost player scores for a special event. The plan is to take the current scores and replace them with their squared values. For example, a score of 8 becomes 64.
 
 Your task is to write a program that takes exactly 10 integer scores, calculates the square of each score, and updates the array in-place. Finally, print the new, boosted scores.
@@ -17,23 +15,21 @@ Your task is to write a program that takes exactly 10 integer scores, calculates
 ### Sample 1:
 Input
 Output
-
 ```
 2 4 5 -1 0 10 3 7 8 6
 ```
-
 ```
 4 16 25 1 0 100 9 49 64 36
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T17:06:57.594Z  
+**Submitted:** 2026-12-26T16:33:51.779Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -42,7 +38,7 @@ int main() {
 
     for (i = 0; i < 10; i++) {
         scanf("%d", &scores[i]);
-        scores[i]=scores[i]*scores[i];
+        scores[i] = scores[i]*scores[i];
     }
 
     // --- Your Code Here ---
