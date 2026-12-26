@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Inventory Data Duplication
-
 You are working on an inventory management system. You have a list of 8 product IDs stored in an array. Before performing any operations on this list, you need to create an exact duplicate for backup purposes.
 
 Your task is to read 8 integers representing product IDs from the user, store them in an array, and then use the `memcpy()` function to create a complete copy of this array in a second array. Finally, print the elements of the newly created (copied) array.
@@ -17,23 +15,21 @@ Your task is to read 8 integers representing product IDs from the user, store th
 ### Sample 1:
 Input
 Output
-
 ```
 101 202 303 404 505 606 707 808
 ```
-
 ```
 101 202 303 404 505 606 707 808
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T17:18:35.093Z  
+**Submitted:** 2026-12-26T16:44:31.579Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 #include <string.h>
 
@@ -48,6 +44,7 @@ int main() {
         scanf("%d", &original_ids[i]);
     }
 
+    /* --- Your code here --- */
     memcpy(copied_ids,original_ids,sizeof(original_ids));
 
 
