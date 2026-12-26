@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Sensor Data Cleaning
-
 You are tasked with cleaning up data from a faulty sensor. The sensor provides 12 integer readings, but sometimes it produces wrong negative values. Your job is to write a program that reads these 12 values into an array, replaces every negative number with 0, and then prints the corrected array. This process is a simple form of data cleaning, ensuring all readings are non-negative.
 
 ### Input Format
@@ -15,23 +13,21 @@ You are tasked with cleaning up data from a faulty sensor. The sensor provides 1
 ### Sample 1:
 Input
 Output
-
 ```
 10 -5 8 0 -12 22 4 -1 99 1 -7 5
 ```
-
 ```
 10 0 8 0 0 22 4 0 99 1 0 5
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T16:53:55.569Z  
+**Submitted:** 2026-12-26T16:30:48.923Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -40,13 +36,20 @@ int main() {
 
     for (i = 0; i < 12; i++) {
         scanf("%d", &readings[i]);
-        if(readings[i]<0)
+        if (readings[i]<0)
         {
-        readings[i]=0;
+            readings[i] = 0;
         }
     }
 
+    // --- START YOUR CODE HERE ---
     
+
+
+    // --- END YOUR CODE HERE ---
+
+
+
     for (i = 0; i < 12; i++) {
         printf("%d ", readings[i]);
     }
