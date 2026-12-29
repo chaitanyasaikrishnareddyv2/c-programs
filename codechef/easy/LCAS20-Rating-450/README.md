@@ -34,16 +34,15 @@ Output
 **Language:** C  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T08:59:07.850Z  
+**Submitted:** 2026-12-29T08:59:36.316Z  
 
 ```c
 #include <stdio.h>
 
 int main() {
-	// your code goes here
-    printf("   *\n  ***\n  *****\n*******");
+    printf("   *\n  ***\n *****\n*******");
+    return 0;
 }
-
 
 ```
 
