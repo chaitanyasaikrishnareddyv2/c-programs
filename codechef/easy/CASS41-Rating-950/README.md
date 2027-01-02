@@ -39,7 +39,7 @@ $7$ is sum of two primes, $2$ and $5$. $19$ is sum of two primes, $2$ and $17$. 
 **Language:** C  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T09:05:31.335Z  
+**Submitted:** 2027-01-02T10:00:05.703Z  
 
 ```c
 #include <stdio.h>
@@ -47,7 +47,7 @@ $7$ is sum of two primes, $2$ and $5$. $19$ is sum of two primes, $2$ and $17$. 
 // Function to check if a number is prime
 int isPrime(int num) {
     if (num <= 1) return 0; // 0 and 1 are not prime numbers
-    for (int i = 2; i * i <= num; i++) {
+    for (int i = 2; i <= num/2; i++) {
         if (num % i == 0) return 0; // If divisible by any number, not prime
     }
     return 1; // If not divisible by any number, prime
