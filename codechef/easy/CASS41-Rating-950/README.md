@@ -4,8 +4,6 @@
 
 ## Problem
 
-### Sum of Primes
-
 Write a program to check whether a number can be express as sum of two prime numbers.
 
 ### Input Format
@@ -41,7 +39,7 @@ $7$ is sum of two primes, $2$ and $5$. $19$ is sum of two primes, $2$ and $17$. 
 **Language:** C  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T11:58:51.241Z  
+**Submitted:** 2027-01-02T09:05:31.335Z  
 
 ```c
 #include <stdio.h>
