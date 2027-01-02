@@ -4,24 +4,21 @@
 
 ## Problem
 
-### USD
-
 Write a C program to print `$`
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-02T04:23:39.933Z  
+**Submitted:** 2027-01-02T08:21:53.652Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 
 int main() {
-	printf("$");
-	return 0;
-
+	// your code goes here
+    printf("$");
 }
 
 
